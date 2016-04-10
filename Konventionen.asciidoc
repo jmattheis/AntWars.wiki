@@ -34,7 +34,7 @@ class CostCalculator
 Die Commit-Message eines Commit soll kurz und knapp, aber informativ die Wirkung deines Commits beschreiben.
 
 ----
-Kurze Zusammenfassung der Änderungen (nicht mehr als ~50 Zeichen)
+[#ISSUE_NUMMER] Kurze Zusammenfassung der Änderungen (nicht mehr als ~50 Zeichen)
 Was deine Änderung bringt
 Weitere Infos
 ----
