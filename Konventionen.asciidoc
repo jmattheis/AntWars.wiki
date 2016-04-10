@@ -1,0 +1,62 @@
+= Namensvergabe
+
+== Windows Forms
+
+Für die Anwendung in Windows Forms gilt:
+https://msdn.microsoft.com/en-us/library/aa263493%28v=vs.60%29.aspx/[Zur Orientierung]
+----
+label = lbl_gameStart
+group = grp_gameConfig
+button = btn_configLoad
+numeric = nmc_sugarMin
+panel = pnl_config
+----
+
+== Variablen und Methoden
+
+Const/static/readonly Variablen werden in Capslock formuliert und mit einem "_" als Trennzeichen separiert.
+----
+public static readonly string OUT_OF_SUGAR
+----
+Die Namensvergabe von Methoden, Parametern und lokalen Variablen erfolgt in https://msdn.microsoft.com/de-de/library/x2dbyw72%28v=vs.71%29.aspx/[camelCase].
+----
+private CoordsInView[] coordsInViews
+public void nextTick()
+----
+Properties und KlassenNamen werden in https://msdn.microsoft.com/de-de/library/x2dbyw72%28v=vs.71%29.aspx/[PascalCase] verfasst.
+----
+public int SugarAmount { get; private set; }
+class CostCalculator
+----
+
+= Git
+
+Die Commit-Message eines Commit soll kurz und knapp, aber informativ die Wirkung deines Commits beschreiben.
+
+----
+Kurze Zusammenfassung der Änderungen (nicht mehr als ~50 Zeichen)
+Was deine Änderung bringt
+Weitere Infos
+----
+
+= Issues
+
+Issues haben ein Konzept sowie eine Analyse bei der Erstellung oder bei der späteren Diskussion zu erhalten. So weiß jeder Entwickler Bescheid, welche Änderungen durchgeführt werden und kann diese im Notfall selbst ausführen.
+Des Weiteren können so frühzeitig fehlerhafte Ansätze terminiert werden.
+Bei Größeren Issues gilt es eine Unterteilung dieser in mehrere Teilgebiete vorzunehmen.
+
+= Branches
+
+Bei der Benennung eines Branches wird sich an einigen "Branch naming conventions" eines Posts in http://stackoverflow.com/questions/273695/git-branch-naming-best-practices#answer-6065944/[stackoverflow] orientiert.
+
+Bereiche werden mit einem "/" separiert und Bezeichnungen mit einem "_" anstatt eines Leerzeichens getrennt.
+Als Bereichsbezeichnung dienen beispielsweise:
+----
+bugfix/..
+featue/...
+release/...
+----
+
+= Pull Requests
+
+Bei der Erstellung eines Pull Requests ist darauf zu achten, alle betroffenen Änderungen zu erwähnen und entsprechend zu beschreiben. Der Titel soll den Pull Request umrahmen und beim Lesen sofort aussagen können, worum es in diesem geht.
