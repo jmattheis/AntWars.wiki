@@ -31,21 +31,17 @@ class CostCalculator
 
 = Git
 
+== Commit-Messages
 Die Commit-Message eines Commit soll kurz und knapp, aber informativ die Wirkung deines Commits beschreiben.
 
 ----
 [#ISSUE_NUMMER] Kurze Zusammenfassung der Änderungen (nicht mehr als ~50 Zeichen)
+
 Was deine Änderung bringt
 Weitere Infos
 ----
 
-= Issues
-
-Issues haben ein Konzept sowie eine Analyse bei der Erstellung oder bei der späteren Diskussion zu erhalten. So weiß jeder Entwickler Bescheid, welche Änderungen durchgeführt werden und kann diese im Notfall selbst ausführen.
-Des Weiteren können so frühzeitig fehlerhafte Ansätze terminiert werden.
-Bei Größeren Issues gilt es eine Unterteilung dieser in mehrere Teilgebiete vorzunehmen.
-
-= Branches
+== Branches
 
 Bei der Benennung eines Branches wird sich an einigen "Branch naming conventions" eines Posts in http://stackoverflow.com/questions/273695/git-branch-naming-best-practices#answer-6065944/[stackoverflow] orientiert.
 
@@ -56,6 +52,12 @@ bugfix/..
 featue/...
 release/...
 ----
+
+= Issues
+
+Issues haben ein Konzept sowie eine Analyse bei der Erstellung oder bei der späteren Diskussion zu erhalten. So weiß jeder Entwickler Bescheid, welche Änderungen durchgeführt werden und kann diese im Notfall selbst ausführen.
+Des Weiteren können so frühzeitig fehlerhafte Ansätze terminiert werden.
+Bei Größeren Issues gilt es eine Unterteilung dieser in mehrere Teilgebiete vorzunehmen.
 
 = Pull Requests
 
