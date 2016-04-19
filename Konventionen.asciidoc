@@ -1,3 +1,5 @@
+image::http://img-9gag-fun.9cache.com/photo/a97ZdQK_460s_v1.jpg[Konventionen...]
+
 = Namensvergabe
 
 == Windows Forms
